@@ -18,6 +18,7 @@ namespace mystd {
             template <typename U>
             move_iterator& operator=(const move_iterator<U>& other) {
                 m_iterator = other.m_iterator;
+                return *this;
             }
 
             Iterator base() const {
